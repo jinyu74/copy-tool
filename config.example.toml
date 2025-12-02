@@ -1,0 +1,16 @@
+# Path to watch for new files.
+watch_dir = "/path/to/watch"
+# Where to place uploads on the remote host.
+remote_dir = "/remote/target"
+# SQLite database location for logs.
+db_path = "logs.db"
+# Either "copy" (keep local file) or "move" (delete after upload).
+mode = "copy"
+
+[remote]
+host = "example.com"
+port = 22
+username = "user"
+# One of password or key_path must be provided.
+password = "changeme"
+key_path = "/home/user/.ssh/id_rsa"
